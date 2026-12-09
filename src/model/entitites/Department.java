@@ -1,4 +1,4 @@
-package entitites;
+package model.entitites;
 
 public class Department {
     private Integer id;

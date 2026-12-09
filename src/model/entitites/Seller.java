@@ -1,4 +1,4 @@
-package entitites;
+package model.entitites;
 
 public class Seller {
     private Integer id;
